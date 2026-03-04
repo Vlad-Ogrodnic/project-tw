@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Istoria Jocurilor Video</title>
+  <meta name="title" content="Istoria Jocurilor Video">
+  <meta name="description" content="Partea de HTML/CSS pentru proiectul de la Tehnici Web ">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i%7CRaleway:300,300i,400,400i,500,500i,600,600i,700,700i%7CPoppins:300,300i,400,400i,500,500i,600,600i,700,700i&display=swap">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <header id="header">
+    <div class="container">
+
+      <h1><a href="index.html">ISTORIA JOCURILOR VIDEO</a></h1>
+      <nav id="navbar" class="navbar">
+        <a class="mobile-nav-toggle"><b>☰</b></a>
+        <ul>
+          <li><a class="nav-link active" href="#header">Titlu</a></li>
+          <li><a class="nav-link" href="#introducere">Introducere</a></li>
+          <li><a class="nav-link" href="#Console">Console</a></li>
+          <li><a class="nav-link" href="#tipuri">Calculatoare</a></li>
+          <li><a class="nav-link" href="#Sfarsitul-anilor-2000">Sfarsitul-anilor-2000</a></li>
+          <li><a class="nav-link" href="#Prezent">Prezent</a></li>
+          <li><a class="nav-link" href="#Minigame">Minigameㅤ</a></li>
+          <div id="login-section">
+            <input type="text" id="login-input" placeholder="Numele tau" required pattern="/^[A-Za-z\s]+$/"/>
+            <button id="login-button">Login</button>
+          </div>
+          
+          <div id="game-section" style="display:none;">
+            <button id="logout-button">Logout</button>
+          </div> 
+        </ul>
+         
+
+          
+      </nav>
+    </div>
+  </header>
+
+  <section id="introducere">
+    <div class="custom-container">
+      <div class="section-title">
+        <h2>Introducere/Overview</h2>
+        <p>Cum au aparut jocurile video?</p>
+      </div>
+
+      <div class="custom-row content">
+        <div class="custom-col text">
+          <p>
+
+            Primele jocuri video au apărut în anii 1950 și 1960, inițial ca experimente științifice și demonstrații ale
+            tehnologiei de atunci.
+            Desi este un subiect destul de controversat, majoritatea oamenilor sunt de acord ca primul joc video a fost
+            <a href="https://en.wikipedia.org/wiki/Tennis_for_Two">Tennis for Two</a>, creat în 1958 de fizicianul
+            american William Higinbotham
+            , folosind un osciloscop și un calculator analogic, care se poate vedea in prima imagine.
+          </p>
+          <p>Jocurile video au fost inițial asociate cu laboratoarele de cercetare și industria militară, dar
+            popularitatea lor a crescut rapid odată cu
+            introducerea consolelor de jocuri și a arcade-urilor în anii 1970 si mai ales in anii 1980. Astfel, s-a
+            creat "ecpoca de aur" a jocurilor video, timp in care au aprut jocuri faimoase precum <a
+              href="https://en.wikipedia.org/wiki/Space_Invaders">Space Invaders</a> (1978) si <a
+              href="https://en.wikipedia.org/wiki/Pac-Man">Pac-Man</a> (1980) care a durat
+            pana la sfarsitul anilor 1980. Acest lucru s-a intamplat atat deoarece consolele si calulatoarele personale
+            devenisera mai populare, dar si pentru ca
+            preferintele jucatorilor incepusera sa se schimbe catre alte feluri de jocuri video.
+          </p>
+          <p>In tot acest timp, chiar si in zilele de astazi, industria jocurilor video a continuat sa screasca, iar, la
+            nivel global,
+            a ajuns sa aiba venituri anuale de peste <b><span style="color: green">300 de miliarde</span></b> de dolari
+            americani.
+            Din cauza acestei cresteri continue a populritatii jocurilor, majoritatea "istoriei" s-a petrecut, de fapt,
+            dupa anii 1990.
+          </p>
+          <p>In mod similar cu industria
+            filmelor (cu mai mult timp in urma fata de jocruile video, desigur), in zilele de astazi, fata de la
+            inceput, este mult mai usor ca cineva sa isi creeze propriul joc,
+            astfel calitatea mediana a unui joc a scazut. Cu toate acestea, capabilitatile tehnologice din zilele
+            noastre, combinate cu numarul urias de jocuri,
+            au dus la un numar mult mai mare de jocuri bune decat in trecut, mai ales deoarcece definitia unui joc "bun"
+            este un lucru subiectiv.
+          </p>
+          <p>Daca in trecut toate jocurile erau facute pentru un anumit grup de oameni, mai exact adolescentii din
+            vremea aceea, acum exista jocuri pentru aproape oricine, de orice varsta sau nationalitate,
+            jocurile avand zeci sau chair sute de categorii diferite.
+          </p>
+        </div>
+
+        <div class="custom-col images">
+          <div class="image-container">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tennis_For_Two_on_a_DuMont_Lab_Oscilloscope_Type_304-A.jpg/640px-Tennis_For_Two_on_a_DuMont_Lab_Oscilloscope_Type_304-A.jpg"
+              alt="Tennis for two">
+            <div class="image-overlay">Tennis for Two</div>
+          </div>
+
+          <div class="image-container">
+            <img src="https://media.cnn.com/api/v1/images/stellar/prod/200518114838-05-pac-man-40.jpg" alt="Pac-Man">
+            <div class="image-overlay">Pac-Man</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="tipuri">
+    <div class="custom-container">
+      <div class="section-title">
+        <h2>PC sau consola?</h2>
+        <p>Diferentele intre jocurile de pe calculator si cele de pe console</p>
+      </div>
+      <h3><u>Casual/Competitive</u></h3>
+      <p>
+        Chiar daca am mentionat cum calculatorele si consolele au devenit mai populare decat arcade-urile la inceputul
+        anilor 1990, am evitat sa vorbesc despre calculatoarea in sectiunea anterioara, deoarece
+        ele au devenit mai populare decat consolele abia in anii 2000, dar si pentru ca jocurile jucacte pe calculator
+        sunt diferite de cele de pe console din mai multe puncte de vedere.
+      <p>Mai exact, de-a lungul anilor, consolele au devenit preferate de jucatori care se joaca jocuri exclusiv pentru
+        a se relaxa, iar calculatorul a devenit platforma preferata pentru cei
+        ce cauta jocuri cat mai competitive si sunt dispusi sa isi petreaca timp in fiecare zi pentru a deveni din ce in
+        ce mai buni.
+      </p>
+      <h3><u>Avantaje si dezavantaje</u></h3>
+      <p>
+        O alta diferenta majora intre jocurile de pe console si cele de pe calculator este modul in care sunt jucate,
+        respectiv cu un <a href="https://en.wikipedia.org/wiki/Game_controller">controller</a> cand vine vorba de
+        console si cu un mouse si
+        o tastatura pe calculator. Acest lucru face anumite tipuri de jocuri mult mai usoare de jucat ep un calculator
+        decat pe o consola, dar si vice-versa.
+      </p>
+      <h4>Avantajul principal la calculatoare</h4>
+      <p>Jocurile de strategie au devenit populare pe calculator la inceputul anilor 2000, deoarece aceste jocuri aveau
+        nevoie de multe butoane
+        care fac actiuni diferite, tastaura fiind singura solutie, din cauza numarului urias de taste.
+      </p>
+      <p>Un exemplu de joc de strategie pe calculator foarte popular in anii 2000 este <a
+          href="https://en.wikipedia.org/wiki/Age_of_Empires_III">Age of Empires III</a>, dezvoltat de Ensemble Studios
+        și publicat de Microsoft Game Studios.
+        Lansat în 2005, jocul permite jucătorilor să controleze o putere colonială și să își extindă imperiul.
+        Cu o grafică îmbunătățită și o mecanică de joc complexă, Age of Empires III oferă o experiență captivantă și
+        variată, cu campanii istorice, moduri multiplayer și opțiuni de personalizare.
+        Acest joc a primit recenzii pozitive pentru grafică, gameplay și inovație, contribuind la consolidarea seriei
+        Age of Empires ca unul dintre cele mai iconice francize de strategie în timp real.
+      </p>
+      <img
+        src="https://gaming-cdn.com/images/products/11272/screenshot/age-of-empires-iii-definitive-edition-knights-of-the-mediterranean-pc-game-steam-wallpaper-1-big.jpg?v=1713189262"
+        alt="Age of Empires 3" class="custom-col images">
+      <h4>Avantajul principal al consolelor</h4>
+      <p>Cu toate acestea, exista si anumite jocuri unde jucatorii pe console au un avantaj cand vine vorba de "input",
+        mai exact jocurile de curse.
+        Jucatorii pe calculator pot sa isi miste masina folosind tastatura, cel mai des cu tastele "W"(in
+        fata),"A"(stanga),"S"(in spate) si "D"(in dreapta).
+        Apasand 2 dintre aceste butoane in acelasi timp, un jucator pe calculator isi poate schimba directia doar din 45
+        in 45 de grade, pe cand jucatorii pe consola au <a href="https://en.wikipedia.org/wiki/Analog_stick"> strick-uri
+          analog</a>
+        , care le permit sa vireze la orice unghi posibil, ceea ce le ofera un mare avantaj. </p>
+      <p>Un astfel de joc este <a href="https://en.wikipedia.org/wiki/Gran_Turismo_4">Gran Turismo 4</a>,un joc de curse
+        dezvoltat de Polyphony Digital și lansat pentru consola PlayStation 2 în 2004.
+        Jocul a fost aclamat pentru grafica sa impresionantă și realismul fizicii mașinilor.
+        Cu peste 700 de mașini și 50 de circuite reale și fictive, Gran Turismo 4 oferă o experiență vastă de joc.
+        Modul "Cariera" permite jucătorilor să avanseze într-un sistem progresiv de curse și să-și îmbunătățească
+        abilitățile de conducere.
+        În plus, jocul include și moduri de multiplayer, cum ar fi modul Split Screen și modul online pentru a concura
+        cu alți jucători din întreaga lume.</p>
+      <img src="https://assets-prd.ignimgs.com/2023/03/27/gran-turismo-4-1679938565173.jpg" alt="Gran turismo 4"
+        class="custom-col images">
+
+    </div>
+  </section>
+  <section id="Console">
+    <div class="custom-container">
+      <div class="section-title">
+        <h2>Era consolelor</h2>
+
+
+        <p>Pe ce Console sunt jucate jocurile video?</p>
+
+      </div>
+      <p>
+        Dupa cum am mentionat si in sectiunea anterioara, unul dintre principalele motive pentru care arcade-urile
+        au ajuns sa fie considerate "invechite" a fost crestera in popularitate a consolelor
+        si a calculatoarelor personale. Acest lucru a fost,desigur, si deoarece aceste noi console aveau multe
+        avantaje, precum:
+
+      </p>
+      <ul>
+        <li>
+          Accesibilitatea: Jucătorii puteau juca de acasa, fara a
+          trebui sa mearga fizic undeva de fiecare data.
+        </li>
+        <li>
+          Costurile reduse: Odata ce cumparau o consola sau un
+          calculator, jucătorii puteau juca jocuri nelimitat, fără a fi nevoie să plateasca monede pentru fiecare
+          partidă, așa cum era necesar în arcade-uri.
+        </li>
+        <li>
+          Varietatea: Consolele aveau o gamă mult mai largă de
+          titluri disponibile comparativ cu arcade-urile.
+        </li>
+      </ul>
+
+    </div>
+    <div class="custom-container">
+      <div class="custom-row content">
+        <div class="custom-col text">
+          <div class="section-title">
+
+            <p>Istoria Consolelor</p>
+          </div>
+
+          <div class="large-text">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+
+                <a class="nav-link active show" href="#Nintendo">Nintendo</a>
+              </li>
+              <li>
+                <a class="nav-link active show" href="#Playstation">PlayStation</a>
+              </li>
+              <li>
+                <a data-bs-toggle="tab" href="#X-box">X-box</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="custom-col images">
+          <div class="image-container">
+            <div class="animation-container">
+              <img id="controller" src="nes.png" alt="NES">
+              <p id="year">NES (1985)</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="tab-content">
+          <div class="tab-pane active show" id="Nintendo">
+            <a href="https://www.nintendo.com/us/">
+              <h3><span class="large-text">Nintendo</span></h3>
+            </a>
+
+            <p>
+
+              Nintendo este o companie foarte importanta în industria jocurilor video, aducând inovație și
+              distracție în casele jucătorilor din întreaga lume. De la lansarea legendarului Nintendo
+              Entertainment
+              System (NES) în 1985, Nintendo a continuat să surprindă și să inspire generații întregi de jucători.
+              Game Boy, lansat în 1989, a revoluționat gamingul portabil,
+              iar Super Nintendo Entertainment System (SNES) a oferit experiențe de joc încântătoare. Cu Nintendo
+              64, lansat în 1996, am fost introduși în era jocurilor 3D,
+              iar GameCube a adus grafică avansată și jocuri captivante în 2001. Seria de console portabile a
+              continuat cu Game Boy Advance, Nintendo DS și Nintendo 3DS,
+              oferind o gamă vastă de jocuri pentru a fi jucate oriunde și oricând. Cu Wii, lansat în 2006,
+              Nintendo a redefinit modul în care jucăm, introducând controale de mișcare
+              și experiențe de joc sociale. Apoi, Wii U a adus inovații suplimentare, iar Nintendo Switch, lansat
+              în 2017, a cucerit inimile jucătorilor cu versatilitatea sa unică,
+              permițându-le să joace acasă sau pe drum. În fiecare etapă a evoluției sale, Nintendo a rămas fidelă
+              viziunii sale de a oferi distracție și aventură pentru toate
+              vârstele și stilurile de joc.
+            </p>
+
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Nintendo.svg/2560px-Nintendo.svg.png"
+              alt="Nintendo logo1" class="custom-col images">
+            <img src="https://seeklogo.com/images/N/nintendo-switch-logo-38D4F5C7E7-seeklogo.com.png"
+              alt="Nintendo logo2" class="custom-col images">
+          </div>
+        </div>
+        <div class="tab-content">
+          <div class="tab-pane active show" id="Playstation">
+            <a href="https://www.playstation.com/en-ro/">
+              <h3><span class="large-text">PlayStation</span></h3>
+            </a>
+            <p>
+              PlayStation a redefinit peisajul gamingului de la lansarea sa în 1994.
+              Cu PlayStation, jucătorii au fost introduși în lumea jocurilor 3D și graficii avansate.
+              PlayStation 2, lansat în 2000, a devenit cea mai bine vândută consolă din istorie, oferind o gamă
+              vastă de jocuri și funcții multimedia.
+              PlayStation 3, lansat în 2006, a continuat să aducă inovații tehnologice, cum ar fi Blu-ray-ul și
+              jocurile online.
+              PlayStation 4, lansat în 2013, a adus jocuri de înaltă definiție și experiențe de realitate virtuală
+              cu PlayStation VR. În 2020,
+              PlayStation 5 a ridicat stacheta cu grafică impresionantă, viteze de încărcare rapide și un nou
+              nivel de imersiune în jocuri. În fiecare etapă,
+              PlayStation a fost sinonim cu excelența tehnologică și titluri de joc captivante, atrăgând milioane
+              de fani din întreaga lume în universul său bogat de gaming.
+            </p>
+
+            <div class="image-container-2">
+              <img src="https://1000logos.net/wp-content/uploads/2017/05/emblem-PlayStation.png"
+                alt="PlayStation old logo">
+              <img src="https://d1lss44hh2trtw.cloudfront.net/assets/editorial/2020/01/sony-reveals-ps5-logo.jpg"
+                alt="PlayStation current logo">
+            </div>
+          </div>
+        </div>
+        <div class="tab-content">
+          <div class="tab-pane active show" id="X-box">
+            <a href="https://www.xbox.com/ro-RO/">
+              <h3><span class="large-text">X-box</span></h3>
+            </a>
+            <p>
+              Xbox este o serie de console de jocuri video dezvoltate de Microsoft,
+              care a intrat pe piață pentru prima dată în 2001 cu lansarea consolei Xbox original.
+              A urmat Xbox 360 în 2005, cunoscut pentru capacitatea sa puternică de procesare și extinsa
+              bibliotecă de jocuri,
+              inclusiv titluri precum "Halo" și "Gears of War".
+              Xbox One a fost lansat în 2013, aducând noi caracteristici precum Kinect
+              și funcționalitatea de divertisment all-in-one, îmbinând jocurile cu televiziunea, muzica și
+              aplicațiile. În 2020, Microsoft
+              a lansat Xbox Series X și Xbox Series S, oferind jucătorilor o nouă generație de gaming, cu grafică
+              avansată și îmbunătățiri hardware,
+              precum și servicii precum Xbox Game Pass, care oferă acces la o bibliotecă extinsă de jocuri pentru
+              abonați. Cu Xbox, Microsoft a rămas
+              angajată să ofere experiențe de joc de înaltă calitate și opțiuni variate pentru comunitatea sa de
+              jucători.
+            </p>
+            <div class="image-container-2">
+              <img
+                src="https://fiu-original.b-cdn.net/fontsinuse.com/use-images/59/59312/59312.png?filename=Microsoft_XBOX-square.png"
+                alt="X-Box old logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Xbox_one_logo.svg/2048px-Xbox_one_logo.svg.png"
+                alt="X-Box current logo">
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="Sfarsitul-anilor-2000" class="Sfarsitul-anilor-2000">
+    <div class="custom-container">
+      <div class="section-title">
+        <h2>Sfarsitul anilor 2000</h2>
+        <p>Evolutia jocurilor catre sfarsitul anilor 2000</p>
+      </div>
+
+      <div class="custom-row content">
+        <div class="custom-col text">
+          <h3><u>Evolutia graficii jocurilor 3D</u></h3>
+          <p>
+            La sfârșitul anilor 2000, industria jocurilor video a cunoscut o perioadă de efervescență și inovație, in
+            special in ceea ce priveste grafica jocurilor.
+            Titluri emblematice precum <a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV">Grand Theft Auto
+              IV</a> , <a href="https://en.wikipedia.org/wiki/Call_of_Duty_4:_Modern_Warfare">Call of Duty 4: Modern
+              Warfare</a>
+            și <a href="https://en.wikipedia.org/wiki/BioShock">BioShock</a> au stabilit noi standarde în industrie.
+          </p>
+          <p>În timp ce jocurile single-player continuau să fie apreciate, jocurile multiplayer și experiențele sociale
+            în jocuri au început să capete o importanță din ce în ce mai mare,
+            transformând modul în care oamenii se conectează și interacționează în lumea virtuală a gamingului.
+          </p>
+
+          <h3><u>Jocurile de ritm</u></h3>
+          <p>
+            Totusi, o exceptie la acesta regula au fost jocurile de ritm, care au devnenit din ce in ce mai populare
+            incepand cu sfarsitul aniilor 90, atingand apogeul in perioada 2005-2010.
+            Ele inca sunt si mereu au fost mult mai populare in tari precum Japonia si Coreea de Sud sau din Sud-Estul
+            Asiei decat in Europa sau America, insa in "epoca de aur" a lor puteau fi considerate "mainstream" si in
+            tari din "Vest".
+          </p>
+          <p>
+            Aceste jocuri sunt extrem de variate in sensul ca pot fi jucate in mod casual, pe o consola nintendo, ei
+            avand cea mai variata gama de astfel de jocuri, precum <a
+              href="https://en.wikipedia.org/wiki/Taiko_no_Tatsujin">Taiko no Tatsujin</a> sau <a
+              href="https://en.wikipedia.org/wiki/Rhythm_Heaven">Rythm heaven</a>, dar si la un arcade, folosing moduri
+            de input speciale
+            cum ar fi o <a href="https://doyo-game.com/cdn/shop/files/51JS-EwNTHL._SX522.jpg?v=1688972602">chitara de
+              plastic</a> in jocurile <a href="https://en.wikipedia.org/wiki/Guitar_Hero">Guitar Hero</a>, unele
+            dintre cele mai populare jocuri de ritm existente.
+          </p>
+
+          <p> Spre deosebire de aprope orice alt tip de jocuri, aceste jocuri pot fi jucate si la un nivel foarte
+            competitiv, ele necestitand cel mai mare nivel
+            de "mechanical skill", deoarece jucatorii sunt nevoiti sa faca mai multe actiuni pe secunda decat in orice
+            alt fel de joc. Astfel, jucatorii profesionisti ajung sa fie limitati de propriile abilitati fizice sau
+            chiar de potentialul lor genetic.
+          </p>
+        </div>
+        <div class="custom-col images">
+          <div class="image-container">
+            <img src="https://upload.wikimedia.org/wikipedia/en/b/b7/Grand_Theft_Auto_IV_cover.jpg" alt="GTA4">
+            <div class="image-overlay">Grand Theft Auto IV</div>
+          </div>
+          <div class="image-container">
+            <img src="https://m.media-amazon.com/images/I/71ZHgzPU8HL._UF1000,1000_QL80_.jpg" alt=Taiko>
+            <div class="image-overlay">Taiko no Tatsujin (foarte de popular in Japonia)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <section id="Prezent" class="Prezent">
+    <div class="custom-container">
+
+      <div class="section-title">
+        <h2>Prezent</h2>
+        <p>Jocurile video in prezent</p>
+      </div>
+
+      <div class="custom-row content">
+        <div class="custom-col text">
+          <h3><u>Tipurile de jocuri populare acum</u></h3>
+          <p>Jocurile multiplayer au continuat sa devina din ce in ce mai populare, asa ca, in zilele noastre, cele mai
+            faimoase jocuri competitive sunt cele de tip "FPS", adica <a
+              href="https://en.wikipedia.org/wiki/First-person_shooter">first-person-shooter</a>, deoarece
+            reusesc sa combine aspectul social care vine de la faptul ca sunt multiplayer, cu aspectul competitiv cautat
+            de foarte multi jucatori. Printre acest fel de jocuri se numara <a
+              href="https://en.wikipedia.org/wiki/Counter-Strike_2"> Counter-Strike 2</a>,
+            <a href="https://www.ubisoft.com/en-gb/game/rainbow-six/siege">Rainbow six siege</a>,<a
+              href="https://www.reachthefinals.com/"> The Finals </a>, dar si multe altele
+          </p>
+          <p>Din punct de vedere al platformei, calculatoarele raman in fata consolelor cu aproximativ 30% cand vine
+            vorba de numarul de jucatori, iar jocurile pe console sunt cel mai des <a
+              href="https://www.linkedin.com/pulse/what-story-mode-games-ten-pixel-studio#:~:text=Story%20games%2C%20also%20known%20as,immersion%20in%20a%20captivating%20narrative.">stroy-driven
+            </a>si single-player, cum ar fi seria <a href="https://en.wikipedia.org/wiki/Assassin%27s_Creed">Assassin's
+              Creed </a> sau <a href="https://en.wikipedia.org/wiki/Red_Dead">Red Dead Redemption</a> pe cand cele de
+            calculator
+            pot fi de aproape orice fel. De asemenea, au aparut multe lucruri care ii lasa pe jucatori sa isi aleaga
+            modul in care vor sa se joace, precum abilitatea ca cei
+            de pe consola sa se joace in multiplayer cu cei de pe calculator si vice-versa, dar si multe altele.</p>
+          <p>Chiar daca aceste tipuri de jocuri sunt cele mai populare, in ziua de azi variatatea este mai mare decat a
+            fost vreodata, asa ca, dupa cum am zis si la inceput, exista un joc video pentru
+            aproape oricine, insa, din pacate, majoritatea jocurilor de calitate care nu se incadreaza in tipologiile
+            populare nu ajung sa fie apreciate destul.</p>
+          <h3><u>Viitorul indutriei jocurilor video?</u></h3>
+          <p>In ultimii cativa ani s-a observat un fenomen interesant
+            , faptul ca jocurile pe telefon sunt din ce in ce mai populare si chiar au ajuns sa genereze mai multi bani
+            decat cele pe consola si pe calculator combinate, asa ca poate urmatoarea era
+            spre care ne indreptam ar putea fi aceasta, datorita comfortului oferit de jocurile pe telefon, jucatorii
+            putand sa le joace de oriunde si oricand.
+          </p>
+        </div>
+        <div class="custom-col images">
+          <div class="image-container">
+            <img src="https://cdn.cloudflare.steamstatic.com/apps/csgo/images/csgo_react/social/cs2.jpg"
+              alt="Counter-strike 2">
+            <div class="image-overlay">Counter-strike 2</div>
+          </div>
+          <div class="image-container">
+            <img src="https://cdn.mos.cms.futurecdn.net/TXCXM3kfwn8T6H6zQuWLJ6-1200-80.jpg" alt="RDR2">
+            <div class="image-overlay">Red Dead Redemption 2</div>
+          </div>
+          <div class="image-container">
+            <img src="https://www.aoa.org/AOA/Images/Patient%20stories/Effects_of_gaming_header_image.jpg"
+              alt="Cineva jucand un joc video pe telefon :D">
+            <div class="image-overlay">Cineva jucand un joc video pe telefon :D</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+  </section>
+  <section id="Minigame" class="Minigame">
+    <div class="custom-container">
+      <h1>Extraterestrii din space invaders au invadat acest site! Apasa pe ei ca sa ii distrugi, apoi vezi ce timp ai
+        obtinut!</h1>
+      <p>Insa, inainte de a ataca site-ul, ei vor astepta ca tu sa alegi numarul lor, dar si modul (clasic sau
+        <span class="tooltip">hover<span class="tooltip-text">
+            Nu este nevoie sa apesi extraterestri, ei vor disparea automat odata ce vad cursorul tau, deoarece le este
+            frica de el, insa daca nu ai un cursor, aceasta setare nu are niciun efect</span></span>), si/sau optiunea
+        speciala "fara suprapuneri", pentru a indeplini cerintele "inputuri funcționale" si "folosirea metodei
+        getComputedStyle"
+      </p>
+      <div id="settings">
+        <label for="imageCount">Numarul de extraterestri:</label>
+        <select id="imageCount">
+          
+          <!--<option value="20000">??????</option> -->
+        </select>
+        <label for="difficulty">Mod:</label>
+        <select id="difficulty">
+        </select>
+        <label for="noOverlap">Fara suprapuneri:</label>
+        <input type="checkbox" id="noOverlap" />
+        <p></p>
+        <div id="game-result">
+          <input type="text" id="player-name" placeholder="Inventeaza un nume!" required pattern="^.*:D$"
+            title="Deoarece esti fericit ca ai reusit, arata asta prin a adauga :D la sfarsitul numelui tau">
+
+          <button id="submit-result">Submit</button>
+          <h2>Clasament:<!--<span class="tooltip">Clasament:<span class="tooltip-text">
+    Este salvat, doar ca apare numai dupa ce dai submit la un scor </span></span>--></h2>
+          <div id="leaderboard-container" class="leaderboard-container">
+            <ol id="leaderboard"></ol>
+          </div>
+        </div>
+
+      </div>
+      <p></p>
+      <button id="startGame">Start</button>
+
+    </div>
+
+
+    <div id="timer">Timp: 0s</div> 
+    </div>
+
+    <div class="game-container" id="gameContainer">
+    </div>
+
+    <script src="assets/js/main.js"></script>
+
+
+</body>
+
+</html>

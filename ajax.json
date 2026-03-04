@@ -1,0 +1,14 @@
+{
+  "gameConfig": {
+    "defaultSettings": {
+      "imagePath": "assets/img/space_invader.png",
+      "numberOfImages": 10,
+      "difficulty": "clasic",
+      "noOverlap": true
+    },
+    "availableSettings": {
+      "difficulties": ["clasic", "hover"],
+      "imageCounts": [5, 10, 17, 25, 50]
+    }
+  }
+}
